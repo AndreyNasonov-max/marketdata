@@ -1,0 +1,13 @@
+project_id = "jmwwbuhaktmiisjvjgex"
+
+[functions.sources-sales-json]
+verify_jwt = false
+
+[functions.sources-sales-xml]
+verify_jwt = false
+
+[functions.seed-users]
+verify_jwt = false
+
+[functions.daily-sync]
+verify_jwt = false
